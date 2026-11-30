@@ -1,8 +1,8 @@
 // Site search: a button in the header (or "/" / Ctrl+K) opens a box that searches the FAQ, setup steps, features
 // and the Garmin page as you type. Everything runs in the browser; the other page is read once when the box opens.
 (function () {
-  var PAGES = ['index.html', 'garmin.html', 'privacy.html'];
-  var PAGE_NAMES = { 'index.html': 'Main page', 'garmin.html': 'Garmin page', 'privacy.html': 'Privacy policy' };
+  var PAGES = ['index.html', 'garmin.html', 'privacy.html', 'privacy-garmin.html'];
+  var PAGE_NAMES = { 'index.html': 'Main page', 'garmin.html': 'Garmin page', 'privacy.html': 'Privacy policy', 'privacy-garmin.html': 'Watch app privacy' };
   // Words people type that the page says differently
   var SYNONYMS = {
     login: 'sign', log: 'sign', signin: 'sign', password: 'password sign', account: 'account sign',

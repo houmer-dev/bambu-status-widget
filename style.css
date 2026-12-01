@@ -180,6 +180,8 @@ img.shot { display: block; width: 100%; max-width: 300px; height: auto; margin: 
 .shot-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
 .shot-row img.shot { flex: 1 1 220px; }
 .faq details img.shot { margin: 0 0 14px; }
+.shot-row.watch-row { gap: 12px; }
+.faq details .watch-row img.shot.watch { flex: 1 1 120px; max-width: 150px; min-width: 0; border-radius: 50%; box-shadow: none; }
 
 /* Site search */
 .search-btn { margin-left: 20px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid #4a4a4a; background: transparent; color: var(--text); font: inherit; font-size: 14px; cursor: pointer; vertical-align: middle; }

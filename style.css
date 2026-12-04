@@ -236,3 +236,7 @@ html.search-lock { overflow: hidden; }
 }
 
 /* Garmin watch picker */
+
+/* Help pictures with numbered markers (4 Dec 2026): a bit larger so the markers read on a phone */
+.faq details img.shot { max-width: 380px; }
+.steps li:has(img.watch-step) > img.shot.watch-step { width: 150px; border-radius: 50%; box-shadow: none; }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bambu Status Widget | Android widget for Bambu Lab printers</title>
-  <meta name="description" content="Follow your Bambu Lab print live on your Android lock screen and home screen: time left, progress, filaments and AMS humidity.">
+  <meta name="description" content="Your Bambu Lab print on your Android lock screen and home screen.">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -29,11 +29,11 @@
     <div class="hero">
       <div>
         <h1>Your 3D print<br><span>live on your phone</span></h1>
-        <p class="lead">A live notification and home screen widgets for Bambu Lab printers. See the time left, progress and loaded filaments on your lock screen, without opening an app.</p>
+        <p class="lead">Your Bambu Lab print on your lock screen and home screen.</p>
         <div class="badge-row">
           <a class="btn" href="https://play.google.com/store/apps/details?id=app.bambuwidget">Get it on Google Play</a>
           <a class="btn ghost" href="#features">Features</a>
-          <a class="btn ghost garmin" href="garmin.html">⌚ Garmin Companion <small>New</small></a>
+          <a class="btn ghost garmin" href="garmin.html">⌚ Garmin watch <small>New</small></a>
         </div>
         <p class="note">Free, no ads. Android 12 or newer.</p>
       </div>
@@ -50,82 +50,94 @@
   <section id="features">
     <div class="wrap">
       <h2>What it shows</h2>
-      <p class="sub">You choose what each widget shows.</p>
       <div class="grid">
-        <div class="card wide"><h3><span class="dot" style="background:var(--green)"></span>Live notification</h3><p>Time left and progress on your lock screen and in the notification shade while a print runs, until a few minutes after it ends. On Android 16 it's a Live Update with the progress in the status bar. Each printer gets its own line. Works without any widget, and you can switch it off.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--green)"></span>Progress</h3><p>A ring or bar that fills as the print goes. Paused, failed and offline stand out by colour and shape.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--blue)"></span>Time</h3><p>Time left and the time the print will finish.</p></div>
-        <div class="card"><h3><span class="dot" style="background:#f72323"></span>Filaments</h3><p>All spools in the AMS and on the external holder. The one in use is marked.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--orange)"></span>Temperatures</h3><p>Nozzle and bed temperature and the speed mode.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--cyan)"></span>AMS humidity</h3><p>See when your filament is getting damp.</p></div>
-        <div class="card"><h3><span class="dot" style="background:#8a8a8a"></span>Idle</h3><p>Shows whether the last print finished or failed.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--green)"></span>Fast refresh</h3><p>Every few seconds while the printer heats up, calibrates, changes filament and in the last 10 minutes of a print. Every minute otherwise while your screen is on.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--blue)"></span>Themes</h3><p>Six themes, chosen for each widget. Material takes your phone's colours and follows its dark mode.</p></div>
+        <div class="card wide"><h3><span class="dot" style="background:var(--green)"></span>Live notification</h3><p>Time left and progress on your lock screen.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--green)"></span>Progress</h3><p>A ring or a bar that fills up.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--blue)"></span>Time</h3><p>Time left and finish time.</p></div>
+        <div class="card"><h3><span class="dot" style="background:#f72323"></span>Filaments</h3><p>Your spools. The one in use is marked.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--orange)"></span>Problems</h3><p>Paused, failed and offline stand out.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--cyan)"></span>AMS humidity</h3><p>See when your filament gets damp.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--orange)"></span>Temperatures</h3><p>Nozzle and bed.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--green)"></span>Fast refresh</h3><p>Every few seconds when it matters.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--blue)"></span>Themes</h3><p>Six themes, one per widget.</p></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <h2>Shapes and setup</h2>
-      <p class="sub">Pick a rectangle, a circle or a strip in one of seven sizes, right in the settings. With several printers, one widget can show up to six. Pick one of six themes and make the background as transparent as you like.</p>
+      <h2>Get started</h2>
       <ol class="steps">
-        <li>Install the app from <a href="https://play.google.com/store/apps/details?id=app.bambuwidget">Google Play</a> and open it.</li>
-        <li><span class="step-text">Sign in with your Bambu Lab account, the same one you use in Bambu Handy. Google, Apple and Facebook accounts and two-step verification work too (<a href="#sign-in">how</a>).</span>
-          <img class="shot" src="assets/help/setup-signin.png" alt="The sign-in card in the app: account e-mail, password, a switch for the Chinese server and the Sign in button" loading="lazy"></li>
-        <li><span class="step-text">Choose a shape and size, then tap <b>Place the widget</b>. The preview at the top shows how it will look.</span>
-          <span class="shot-row"><img class="shot" src="assets/help/setup-shapes.png" alt="The shape list: wide rectangle, small and big circle, three strips and Multiple printers in three sizes" loading="lazy"><img class="shot" src="assets/help/setup-place.png" alt="The settings screen with a live preview of the round widget, the Classic theme and the Place the widget button" loading="lazy"></span></li>
+        <li>Install the app from <a href="https://play.google.com/store/apps/details?id=app.bambuwidget">Google Play</a>.</li>
+        <li><span class="step-text">Sign in with your Bambu Lab account. <a href="#sign-in">Help with signing in</a></span>
+          <img class="shot" src="assets/help/setup-signin.png" alt="The sign-in card: e-mail, password and the Sign in button" loading="lazy"></li>
+        <li><span class="step-text">Pick a shape. Tap <b>Place the widget</b>.</span>
+          <span class="shot-row"><img class="shot" src="assets/help/setup-shapes.png" alt="The list of widget shapes" loading="lazy"><img class="shot" src="assets/help/setup-place.png" alt="The preview and the Place the widget button" loading="lazy"></span></li>
       </ol>
-      <p class="note">Tap the widget to refresh it. Tap the camera icon to open Bambu Handy. The live notification is on from the start once you allow notifications; switch it off in the app's settings under <b>Notification</b>.</p>
+      <p class="note">Tap the widget to refresh it. No printer nearby? Tap <b>Try the demo</b>.</p>
     </div>
   </section>
 
   <section id="sign-in">
     <div class="wrap">
       <h2>Signing in</h2>
-      <p class="sub">The app signs in to your Bambu Lab account, the same one you use in Bambu Handy. Your password goes only to Bambu Lab and is never stored.</p>
+      <p class="sub">Use the same account as in Bambu Handy. Your password goes only to Bambu Lab.</p>
       <div class="faq">
         <details>
-          <summary>Which ways of signing in work?</summary>
-          <p>All Bambu Lab accounts work:</p>
-          <ul>
-            <li>an account with an e-mail and password,</li>
-            <li>an account made with Google, Apple or Facebook (you sign in with a code sent by e-mail),</li>
-            <li>an account with two-step verification (authenticator app),</li>
-            <li>an account on the Chinese server (bambulab.cn).</li>
-          </ul>
-          <p>You can also skip the account and connect straight to your printer over your home Wi-Fi.</p>
+          <summary>With e-mail and password</summary>
+          <ol>
+            <li>Enter your e-mail.</li>
+            <li>Enter your password.</li>
+            <li>Tap <b>Sign in</b>.</li>
+          </ol>
+          <img class="shot" src="assets/help/signin-password.png" alt="Sign-in card: 1 e-mail, 2 password, 3 Sign in" loading="lazy">
+          <p>Bambu Lab sometimes e-mails you a code. Type it in and tap <b>Sign in</b> again.</p>
+          <img class="shot" src="assets/help/signin-code.png" alt="The code field: 1 type the code, 2 tap Sign in. Resend code below." loading="lazy">
         </details>
         <details>
-          <summary>How do I sign in with my e-mail and password?</summary>
-          <p>Enter your account e-mail and password and tap <b>Sign in</b>. Sometimes Bambu Lab also sends a verification code to your e-mail. Enter it in the field that appears and tap <b>Sign in</b> again.</p>
+          <summary>With a Google, Apple or Facebook account</summary>
+          <ol>
+            <li>Enter the e-mail of your Bambu Lab account.</li>
+            <li>Leave the password empty.</li>
+            <li>Tap <b>Sign in</b>.</li>
+          </ol>
+          <img class="shot" src="assets/help/signin-social.png" alt="Sign-in card: 1 e-mail, 2 password left empty, 3 Sign in" loading="lazy">
+          <p>Bambu Lab e-mails you a code. Type it in and tap <b>Sign in</b> again.</p>
+          <img class="shot" src="assets/help/signin-code.png" alt="The code field: 1 type the code, 2 tap Sign in. Resend code below." loading="lazy">
+          <p>No code? Check your spam folder or tap <b>Resend code</b>.</p>
+          <p>Used Apple's <i>Hide My Email</i>? Enter the address ending in privaterelay.appleid.com. The code still comes to your normal inbox.</p>
         </details>
         <details>
-          <summary>I signed up with Google, Apple or Facebook. How do I sign in?</summary>
-          <p>Enter the e-mail of your Bambu Lab account and leave the password empty. Tap <b>Sign in</b> and Bambu Lab sends a code to that e-mail. Enter the code and tap <b>Sign in</b> again. No code? Check your spam folder or tap <b>Resend code</b>.</p>
-          <p>If you used Apple's <i>Hide My Email</i>, your account e-mail is the one ending in privaterelay.appleid.com. The code still arrives in your normal inbox.</p>
+          <summary>With two-step verification (authenticator app)</summary>
+          <ol>
+            <li>Enter your e-mail and password. Tap <b>Sign in</b>.</li>
+            <li>Tap <b>Sign in on Bambu Lab's page</b>.</li>
+            <li>Sign in there with your password and the code from your authenticator app.</li>
+          </ol>
+          <img class="shot" src="assets/help/signin-web.png" alt="The message about two-step verification and the Sign in on Bambu Lab's page button" loading="lazy">
+          <p>The app opens again by itself. Or leave the password empty and use the code from your e-mail instead.</p>
         </details>
         <details>
           <summary>The app says Bambu Lab wants to check that I'm not a robot</summary>
-          <p>Bambu Lab sometimes asks for this check after several sign-ins, and only their own page can show it. Tap <b>Sign in on Bambu Lab's page</b> and sign in there; it brings you back to the app when you're done. The check usually stops by itself after a few hours, too.</p>
-          <p>The Google, Apple and Facebook buttons don't work on that page inside an app. If your account was made with one of them, open <a href="https://bambulab.com">bambulab.com</a> in your browser, sign in the usual way and set a password in your account settings. Then sign in on Bambu Lab's page with your e-mail and that password.</p>
+          <p>Tap <b>Sign in on Bambu Lab's page</b> and sign in there. The check usually stops by itself after a few hours.</p>
+          <img class="shot" src="assets/help/signin-web.png" alt="The Sign in on Bambu Lab's page button" loading="lazy">
+          <p>Google, Apple or Facebook account? Those buttons don't work on that page. First set a password at <a href="https://bambulab.com">bambulab.com</a> in your browser. Then sign in with your e-mail and that password.</p>
         </details>
         <details>
           <summary>My account is on the Chinese server</summary>
-          <p>Tick <b>Account on the Chinese server (bambulab.cn)</b> before you tap <b>Sign in</b>.</p>
+          <ol>
+            <li>Turn on <b>Account on the Chinese server (bambulab.cn)</b>.</li>
+            <li>Tap <b>Sign in</b>.</li>
+          </ol>
+          <img class="shot" src="assets/help/signin-china.png" alt="1 the Chinese server switch turned on, 2 Sign in" loading="lazy">
         </details>
         <details>
-          <summary>I use two-step verification with an authenticator app</summary>
-          <p>Enter your e-mail and password and tap <b>Sign in</b>. The app then offers <b>Sign in on Bambu Lab's page</b>: sign in there with your password and the code from your authenticator app, and it brings you back to the app. Or leave the password empty: Bambu Lab sends a code to your e-mail, and that code is enough.</p>
-        </details>
-        <details>
-          <summary>Can I use it without signing in to Bambu Lab?</summary>
-          <p>Yes. Open <b>Printer IP and access code</b> in the app and enter your printer's IP address, serial number and access code. You'll find the IP and access code on the printer under <b>Settings → WLAN</b>. Then tap <b>Save backup and test</b>.</p>
-          <p>The widget then updates only when your phone is on the same Wi-Fi as the printer. If you're signed in too, this is a backup for when the cloud can't be reached. Step by step: <a href="#lan-mode">How do I set up LAN mode?</a></p>
+          <summary>Can I use it without signing in?</summary>
+          <p>Yes. Connect straight to your printer over your home Wi-Fi. See <a href="#lan-mode">How do I set up LAN mode?</a></p>
         </details>
         <details>
           <summary>How long do I stay signed in?</summary>
-          <p>About three months. When Bambu Lab's sign-in runs out, the app asks you to sign in again. The sign-in token stays encrypted on your phone, and <b>Sign out</b> removes it together with your printer details.</p>
+          <p>About three months. Then the app asks you to sign in again.</p>
         </details>
       </div>
     </div>
@@ -137,67 +149,77 @@
       <div class="faq">
         <details>
           <summary>How do I turn on Live Updates?</summary>
-          <p>Live Updates need Android 16 and a phone that shows them. Open the phone's settings, then <b>Notifications</b>, <b>Bambu Status Widget</b>, and allow <b>Live Updates</b> (the name differs a little between phone makers). Other phones get the regular live notification.</p>
+          <p>You need Android 16. Open <b>Settings → Notifications → Bambu Status Widget</b> and turn on <b>Live Updates</b>. The name differs a little between phones.</p>
+          <img class="shot" src="assets/help/live-updates.png" alt="Phone settings for Bambu Status Widget with Live Updates turned on" loading="lazy">
         </details>
         <details id="now-bar">
           <summary>Does it work in the Samsung Now Bar?</summary>
-          <p>Yes, with a workaround. Samsung shows only apps from its own list in the Now Bar, so by default the print shows as a regular notification. Until Samsung adds the app, you can switch it on yourself:</p>
+          <p>Yes, with a hidden switch:</p>
           <ol>
-            <li>Turn on Developer options: open <b>Settings → About phone → Software information</b> and tap <b>Build number</b> seven times.</li>
-            <li>Open <b>Settings → Developer options</b> and turn on <b>Live notifications for all apps</b>.</li>
-            <li>Start a print, or the demo in the app. The time left and progress now show in the Now Bar on the lock screen.</li>
+            <li>Open <b>Settings → About phone → Software information</b>. Tap <b>Build number</b> seven times.</li>
+            <li>Open <b>Settings → Developer options</b>. Turn on <b>Live notifications for all apps</b>.</li>
+            <li>Start a print or the demo. It shows in the Now Bar.</li>
           </ol>
-          <p>The switch is only on newer One UI versions; One UI 8.0 doesn't have it. It works for every app, so other apps' live notifications can show in the Now Bar too. Thanks to the tester who found it!</p>
+          <img class="shot" src="assets/help/now-bar.png" alt="1 tap Build number seven times, 2 turn on Live notifications for all apps, 3 the print in the Now Bar on the lock screen" loading="lazy">
+          <p>Only on newer One UI. One UI 8.0 doesn't have the switch.</p>
         </details>
         <details id="garmin">
           <summary>Does it work on my Garmin watch?</summary>
-          <p>Yes. Get the free <a href="https://apps.garmin.com/apps/889f5606-f47b-47b9-b815-11fd360e28f3">Glance for Bambu Status Widget</a> from the Connect IQ Store, then turn on <b>Settings → Garmin watch</b> in the app (version 1.0.11 or newer). The glance shows the time left; open it for the full screen. The store page lists the watches it runs on; setup steps are on the <a href="garmin.html">Garmin page</a>.</p>
+          <ol>
+            <li>Get the free <a href="https://apps.garmin.com/apps/889f5606-f47b-47b9-b815-11fd360e28f3">Glance for Bambu Status Widget</a> from the Connect IQ Store.</li>
+            <li>In the app, open <b>Settings → Garmin watch</b> and turn on <b>Send the print to my watch</b>.</li>
+          </ol>
+          <img class="shot" src="assets/help/garmin-switch.png" alt="The Send the print to my watch switch turned on" loading="lazy">
+          <p>More on the <a href="garmin.html">Garmin page</a>.</p>
           <span class="shot-row watch-row">
-            <img class="shot watch" src="assets/help/faq-garmin-glance.png" alt="The glance on a Forerunner 955: 1 h 42 min left on Houmer P2S, 62 % with a progress bar" loading="lazy">
-            <img class="shot watch" src="assets/help/faq-garmin-printing.png" alt="The full screen while printing: 1 h 43 min left, 62 %, done at 2:11 pm, and the loaded filaments as dots" loading="lazy">
-            <img class="shot watch" src="assets/help/faq-garmin-paused.png" alt="A paused print in orange: 48 min left, 35 %, filament runout" loading="lazy">
-            <img class="shot watch" src="assets/help/faq-garmin-done.png" alt="A finished print: Done, the model name and its filament dots in a full green ring" loading="lazy">
+            <img class="shot watch" src="assets/help/faq-garmin-glance.png" alt="The glance: 1 h 42 min left, 62 %" loading="lazy">
+            <img class="shot watch" src="assets/help/faq-garmin-printing.png" alt="Printing: time left, percent, finish time and filaments" loading="lazy">
+            <img class="shot watch" src="assets/help/faq-garmin-paused.png" alt="A paused print in orange" loading="lazy">
+            <img class="shot watch" src="assets/help/faq-garmin-done.png" alt="A finished print" loading="lazy">
           </span>
         </details>
         <details>
           <summary>Can I have one widget per printer?</summary>
-          <p>Yes. Every widget can show a different printer, so you can put your main printer on one home screen page and another printer on the next. Place a widget, tap the gear on it (or long-press it and choose edit) and tap the printer it should show. Then place a second widget and pick the other printer.</p>
-          <p>If you place the widget with <b>Place the widget</b> in the app, it asks which printer right away. To see several printers in one widget, use <b>Multiple printers</b> instead.</p>
-          <img class="shot" src="assets/help/faq-printers.png" alt="The printer list in the widget settings: H2Dbig is ticked, P2Small can be tapped instead" loading="lazy">
+          <p>Yes. Tap the gear on the widget, then tap the printer it should show. Place another widget for the next printer.</p>
+          <img class="shot" src="assets/help/faq-printers.png" alt="The printer list in the widget settings" loading="lazy">
+          <p>Want several printers in one widget? Pick <b>Multiple printers</b>.</p>
         </details>
         <details id="lan-mode">
           <summary>How do I set up LAN mode?</summary>
-          <p>LAN mode connects the widget straight to your printer over your home Wi-Fi, without Bambu Lab's cloud. If you're signed in, it's a backup for when the cloud can't be reached. Without an account, it's the only connection.</p>
+          <p>LAN mode connects to your printer over your home Wi-Fi, without Bambu Lab's cloud.</p>
           <ol>
-            <li>On the printer, open <b>Settings → WLAN</b> and note the <b>IP address</b> and the <b>access code</b>.</li>
-            <li>Find the printer's <b>serial number</b> in Bambu Handy or on the printer. If you're signed in, the app fills it in from the printer you picked.</li>
-            <li>In the app, open <b>Printer IP and access code</b> under <b>Backup – home Wi-Fi</b> and enter the IP address, serial number and access code.</li>
-            <li>With your phone on the same Wi-Fi as the printer, tap <b>Save backup and test</b>. When it works, the app shows "Connected" with the printer and its progress.</li>
+            <li>On the printer, open <b>Settings → WLAN</b>. Note the <b>IP</b> and the <b>access code</b>.</li>
           </ol>
-          <img class="shot" src="assets/help/faq-lan.png" alt="The home Wi-Fi fields in the app: printer IP address, serial number, access code and the Save backup and test button" loading="lazy">
-          <p>Without an account, the widget updates only while your phone is on that Wi-Fi. Tip: give the printer a fixed IP address in your router, so it doesn't change after a restart. If you change the printer's access code, enter the new one and test again.</p>
-          <p>The app remembers your printer's certificate and won't send the access code to any other device. If it ever says the certificate changed, check you're on your own Wi-Fi and tap <b>Save backup and test</b> again.</p>
+          <img class="shot" src="assets/help/lan-printer.png" alt="The printer screen: 1 the IP address, 2 the access code" loading="lazy">
+          <ol start="2">
+            <li>In the app, open <b>Printer IP and access code</b>. Enter the IP, serial number and access code. (Signed in? The serial number is filled in.)</li>
+            <li>Tap <b>Save backup and test</b>. Your phone must be on the same Wi-Fi.</li>
+          </ol>
+          <img class="shot" src="assets/help/faq-lan.png" alt="The app fields: IP address, serial number, access code and Save backup and test" loading="lazy">
+          <p>Without an account, the widget updates only on that Wi-Fi. Tip: give the printer a fixed IP in your router.</p>
+          <p>The app says the certificate changed? Check you're on your own Wi-Fi and test again.</p>
         </details>
         <details>
-          <summary>Why doesn't the camera button open the right screen in Bambu Handy?</summary>
-          <p>Open the Bambu Handy settings and set <b>Home Page</b> to <b>Devices</b>.</p>
+          <summary>The camera button opens the wrong screen in Bambu Handy</summary>
+          <p>In the Bambu Handy settings, set <b>Home Page</b> to <b>Devices</b>.</p>
+          <img class="shot" src="assets/help/handy-home.png" alt="Bambu Handy settings: Home Page set to Devices" loading="lazy">
         </details>
         <details>
-          <summary>Is the widget secure?</summary>
-          <p>Yes. You sign in to Bambu Lab, just as in Bambu Handy. Your password goes only to Bambu Lab and is never stored. The app keeps only the sign-in token that Bambu Lab sends back, and it is encrypted on your phone. Nothing is sent to me or anyone else.</p>
+          <summary>Is it secure?</summary>
+          <p>Yes. Your password goes only to Bambu Lab and is never stored. Your sign-in stays encrypted on your phone. Nothing is sent to me.</p>
         </details>
         <details>
-          <summary>Is the widget free?</summary>
-          <p>Yes, and it will stay free. If you like it, please consider supporting further development.</p>
+          <summary>Is it free?</summary>
+          <p>Yes, and it stays free. Want to say thanks?</p>
           <p><a class="coffee" href="https://ko-fi.com/houmer" title="Ko-fi: pay by card or PayPal, no account needed">☕ Buy me a coffee</a></p>
         </details>
         <details>
-          <summary>Does it work with other 3D printer brands?</summary>
-          <p>No, the widget is made only for Bambu Lab printers.</p>
+          <summary>Does it work with other printer brands?</summary>
+          <p>No, only Bambu Lab.</p>
         </details>
         <details>
-          <summary>Will there be more visual styles?</summary>
-          <p>There are six themes now: Classic, Daylight, Material, Liquid, Neon and Candy. Material uses your phone's own colours; Material and Liquid (frosted glass) follow the phone's dark mode.</p>
+          <summary>Which themes are there?</summary>
+          <p>Classic, Daylight, Material, Liquid, Neon and Candy. Material uses your phone's colours.</p>
         </details>
         <details>
           <summary>Will there be an iOS version?</summary>
@@ -209,13 +231,11 @@
 
   <section id="about">
     <div class="wrap about">
-      <!-- Replace the initials with a photo: <img class="avatar" src="assets/jan.jpg" alt="Jan Legát"> -->
       <div class="avatar" aria-hidden="true">JL</div>
       <div>
         <h2>About</h2>
-        <p>I'm <b>Jan Legát</b>, a maker from the Czech Republic. I made this widget because I wanted to check on my prints without opening an app.</p>
-        <p>It's a one-person project with no ads and no tracking. The app talks only to Bambu Lab, your printer and, if you turn it on, your Garmin watch.</p>
-        <p>Questions or bugs? Email me at <a href="mailto:houmer.dev@gmail.com">houmer.dev@gmail.com</a>.</p>
+        <p>I'm <b>Jan Legát</b>, a maker from the Czech Republic. I made this to check my prints without opening an app.</p>
+        <p>No ads, no tracking. Questions or bugs? <a href="mailto:houmer.dev@gmail.com">houmer.dev@gmail.com</a></p>
       </div>
     </div>
   </section>

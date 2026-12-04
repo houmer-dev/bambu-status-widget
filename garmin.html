@@ -26,21 +26,23 @@
 
     <main class="garmin-page">
       <h1>Garmin Companion</h1>
-      <p class="sub">Your print on your Garmin watch: a glance with the time left, and a round screen just like the circle widget.</p>
+      <p class="sub">Your print on your Garmin watch.</p>
       <img class="garmin-shots" src="assets/garmin-screens.png" alt="Three Garmin watch screens: a print at 62 % with 1 h 39 min left and the finish time, a paused print with the reason, and a finished print with its filament dots">
       <div class="grid">
-        <div class="card"><h3><span class="dot" style="background:var(--green)"></span>How it works</h3><p>The app on your phone sends the print status to the watch through Garmin Connect, whenever something changes. The watch needs no Bambu sign-in of its own.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--blue)"></span>What it shows</h3><p>Printer, time left, percent, finish time and the loaded filaments. Paused and failed prints stand out by colour. With several printers, Up and Down switch between them.</p></div>
-        <div class="card"><h3><span class="dot" style="background:#8a8a8a"></span>Always current</h3><p>Between updates the watch counts the time down by itself. If it hasn't heard from your phone for 15 minutes, the numbers turn grey.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--green)"></span>How it works</h3><p>Your phone sends the print to the watch.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--blue)"></span>What it shows</h3><p>Time left, progress, finish time and filaments.</p></div>
+        <div class="card"><h3><span class="dot" style="background:#8a8a8a"></span>Several printers</h3><p>Up and Down switch between them.</p></div>
       </div>
       <h3 class="garmin-install">How to set it up</h3>
       <ol class="steps">
-        <li>Get the watch app from the Connect IQ Store: <a class="dl" href="https://apps.garmin.com/apps/889f5606-f47b-47b9-b815-11fd360e28f3">Glance for Bambu Status Widget</a>. Install it from the Connect IQ app on your phone.</li>
-        <li>In Bambu Status Widget on your phone, open <b>Settings → Garmin watch</b> and turn on <b>Send the print to my watch</b>. Garmin Connect must be on the same phone, paired with your watch.</li>
-        <li>On the watch, open the glances, scroll to the end, choose <b>Edit</b>, then <b>Add</b> and <b>Bambu Status</b>. Within a minute your printer shows up. Press Start on the glance for the full screen.</li>
+        <li>Get <a class="dl" href="https://apps.garmin.com/apps/889f5606-f47b-47b9-b815-11fd360e28f3">Glance for Bambu Status Widget</a> from the Connect IQ Store.</li>
+        <li><span class="step-text">In the phone app, open <b>Settings → Garmin watch</b>. Turn on <b>Send the print to my watch</b>.</span>
+          <img class="shot" src="assets/help/garmin-switch.png" alt="The Send the print to my watch switch turned on" loading="lazy"></li>
+        <li><span class="step-text">On the watch, open the glances. Choose <b>Edit → Add → Bambu Status</b>.</span>
+          <img class="shot watch-step" src="assets/help/faq-garmin-glance.png" alt="The glance on the watch: 1 h 42 min left, 62 %" loading="lazy"></li>
       </ol>
-      <p class="note">No Garmin watch setting in the app? Update it from <a class="dl" href="https://play.google.com/store/apps/details?id=app.bambuwidget">Google Play</a>: you need version 1.0.11 or newer. Installed the test APK from this page earlier? It keeps working, but it gets no updates; uninstall it and install the app from Google Play.</p>
-      <p class="note">So far it has run on a real Forerunner 955; the other models are checked in Garmin's simulator, so tell me how it looks on yours. Not made or endorsed by Garmin or Bambu Lab.</p>
+      <p class="note">No Garmin setting in the app? Update it from <a class="dl" href="https://play.google.com/store/apps/details?id=app.bambuwidget">Google Play</a>.</p>
+      <p class="note">Not made or endorsed by Garmin or Bambu Lab.</p>
       <div class="feedback">
         <span>Feedback, bugs or a photo of it on your wrist:</span>
         <a href="mailto:houmer.dev@gmail.com?subject=Garmin%20Companion">houmer.dev@gmail.com</a>
